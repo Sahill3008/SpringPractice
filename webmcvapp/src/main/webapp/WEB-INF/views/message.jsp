@@ -1,0 +1,1 @@
+<h1>Welcome to Spring web MVC</h1>

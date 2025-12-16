@@ -1,0 +1,14 @@
+# IDEs
+.metadata/
+.project
+.classpath
+.settings/
+.idea/
+.vscode/
+
+# Maven
+**/target/
+
+# OS junk
+Thumbs.db
+.DS_Store
